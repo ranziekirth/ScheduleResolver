@@ -1,3 +1,4 @@
+// models/schedule_analysis.dart
 class ScheduleAnalysis {
 
   final String conflicts;

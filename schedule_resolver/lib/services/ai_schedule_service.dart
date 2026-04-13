@@ -1,3 +1,4 @@
+// services/ai_schedule_service.dart
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
@@ -73,8 +74,8 @@ class AiScheduleService extends ChangeNotifier {
 
     final sections = fullText.split('###');
     for (var section in sections ) {
-      if (section.startsWith('Detected Conflicts')) conflicts = section.replaceFirst('Dectected Conflicts', '').trim();
-      else if(section.startsWith('Rank Tasks')) rankedTasks = section.replaceFirst('Rank Tasks', '').trim();
+      if (section.startsWith('Detected Conflicts')) conflicts = section.replaceFirst('Detected Conflicts', '').trim();
+      else if(section.startsWith('Ranked Tasks')) rankedTasks = section.replaceFirst('Ranked Tasks', '').trim();
       else if (section.startsWith('Recommended Schedule')) recommendedSchedule = section.replaceFirst('Recommended Schedule', '').trim();
       else if (section.startsWith('Explanation')) explanation = section.replaceFirst('Explanation', '').trim();
     }

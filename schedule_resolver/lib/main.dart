@@ -1,3 +1,4 @@
+// main.dart
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:google_fonts/google_fonts.dart';
@@ -25,6 +26,7 @@ class ScheduleResolverApp extends StatelessWidget {
   Widget build(BuildContext context) {
     // TODO: Implement build
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       title: "Schedule Resolver",
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurpleAccent),
